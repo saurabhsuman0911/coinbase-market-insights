@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.jsonl
+Data_Engineer_Challenge_2026.pdf
+code.md

@@ -1,0 +1,6 @@
+websocket-client==1.9.2
+numpy==2.5.5
+statsmodels==0.15.0
+streamlit==1.68.0
+truststore==0.10.5
+pytest==9.2.0
