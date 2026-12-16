@@ -216,17 +216,15 @@ file there every second caused a timeout error.
 ## Working with AI
 
 I used an AI coding agent for most of this. It wrote the bulk of the code,
-the tests and the first drafts of the docs. My job was mostly to steer it
-and to question what it gave me.
+the tests and the first drafts of the docs after i gave basic snippets of
+my starting code.
 
-The first version it produced worked, but I couldn't have explained it in
+The first version it produced on it's own worked, but I couldn't have explained it in
 an interview: asyncio, lots of classes, several "providers". So I asked it
-to start again with something I could actually read: three small files with
-plain functions, dictionaries and for loops. Then I went through every file
-line by line and asked about anything that didn't make sense to me. Some of
-those questions were just me learning (why are sellers called "offer"? It
-turns out Coinbase never sends "ask"), but a couple of them found real
-problems.
+to start again with something i wrote as a basic program . I could actually read: 
+three small files with plain functions, dictionaries and for loops. Then I went 
+through every file line by line and asked about anything that didn't make sense to me. Some of
+those questions were just me learning but a couple of them found real problems.
 
 The one I'm happiest about is a subtle bug. I asked whether every forecast
 actually gets checked, and while answering, it turned out that when the
